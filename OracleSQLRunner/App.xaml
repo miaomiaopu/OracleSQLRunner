@@ -1,0 +1,8 @@
+﻿<Application x:Class="OracleSQLRunner.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:OracleSQLRunner">
+    <Application.Resources>
+         
+    </Application.Resources>
+</Application>
